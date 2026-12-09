@@ -1,10 +1,14 @@
 # **This and that with Python**
 
-[Population change ](https://github.com/DevJupyHUB/my-random-dataviz-with-matplotlib/blob/main/code/pop_change.ipynb)
+[Travel poster](https://github.com/DevJupyHUB/my-random-dataviz-with-matplotlib/blob/main/code/mid_century_travel_poster.ipynb)
+
+<img src="/plots/mid_century_travel_poster.png" width="75%"/>
+
+[Population change](https://github.com/DevJupyHUB/my-random-dataviz-with-matplotlib/blob/main/code/pop_change.ipynb)
 
 <img src="/plots/pop_change.gif" width="75%"/>
 
-[Sea surface temperature anomalies ](https://github.com/DevJupyHUB/my-random-dataviz-with-matplotlib/blob/main/code/sst.ipynb)
+[Sea surface temperature anomalies](https://github.com/DevJupyHUB/my-random-dataviz-with-matplotlib/blob/main/code/sst.ipynb)
 
 <img src="/plots/sst.png" width="75%"/>
 
