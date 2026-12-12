@@ -1,5 +1,9 @@
 # **This and that with Python**
 
+[Xmas postcard](https://github.com/DevJupyHUB/my-random-dataviz-with-matplotlib/blob/main/code/natal.ipynb)
+
+<img src="/plots/natal2026.png" width="75%"/>
+
 [Travel poster](https://github.com/DevJupyHUB/my-random-dataviz-with-matplotlib/blob/main/code/mid_century_travel_poster.ipynb)
 
 <img src="/plots/mid_century_travel_poster.png" width="75%"/>
